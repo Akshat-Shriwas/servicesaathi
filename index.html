@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ServiceSaathi: Two-Wheeler Service Booking UX Case Study</title>
+<link rel="stylesheet" href="style.css"></head><body><main>
+
+<header>
+<div class="k">UX Case Study · Delhi two-wheeler dealership group</div>
+<h1>ServiceSaathi: from 61% drop-off to a 3-tap service booking</h1>
+<p class="mu">Research → redesign → usability testing for a vehicle service booking and history tracker. Role: lead UX designer (research, IA, UI, testing).</p>
+<div class="note"><b>Honesty note:</b> this is a fictional brief. Interview quotes, survey counts and test numbers below are <b>illustrative placeholders</b> showing the expected format. Replace them with your real data before submitting.</div>
+</header>
+
+<section><div class="k">Outcome</div><h2>Results at a glance</h2>
+<div class="g" id="kpi"></div></section>
+
+<section><div class="k">1 · Problem</div><h2>Why do owners and advisors quit?</h2>
+<p>Analytics show 61% of owners abandon booking before confirmation, and advisors abandon job-card updates midway. Goal: task success up ≥25% and SUS ≥75.</p>
+<div class="g" id="hmw"></div></section>
+
+<section><div class="k">2 · Research</div><h2>Heuristic evaluation and competitors</h2>
+<div class="x"><table><thead><tr><th>Heuristic (Nielsen)</th><th>Finding in current product</th><th>Severity</th></tr></thead><tbody id="he"></tbody></table></div>
+<h3 style="margin-top:24px">Competitor review</h3>
+<div class="x"><table><thead><tr><th></th><th>Competitor A (OEM app)</th><th>Competitor B (multi-brand garage app)</th><th>Our gap to exploit</th></tr></thead><tbody id="comp"></tbody></table></div>
+<h3 style="margin-top:24px">Method</h3>
+<p>6 interviews (4 owners, 2 advisors, 20 min each) + 32-response survey (Hindi/English, shared via WhatsApp and showroom QR).</p></section>
+
+<section><div class="k">3 · Synthesis</div><h2>Affinity map themes</h2>
+<div class="g" id="aff"></div></section>
+
+<section><div class="k">4 · Personas</div><h2>Two people we designed for</h2>
+<div class="g" id="per"></div></section>
+
+<section><div class="k">5 · Current-state journey</div><h2>Where it breaks (red = drop-off)</h2>
+<div class="x"><div class="j" id="jm"></div></div></section>
+
+<section><div class="k">6 · Prioritisation</div><h2>Impact vs effort, what we built first</h2>
+<div class="x"><table><thead><tr><th>Idea</th><th>Impact</th><th>Effort</th><th>Decision</th></tr></thead><tbody id="pri"></tbody></table></div></section>
+
+<section><div class="k">7 · IA and design system</div><h2>Structure and tokens</h2>
+<div class="g"><div class="c"><h3>Information architecture</h3><p style="font-size:14px;margin:0"><b>Home</b> → Book service (vehicle → service → slot → confirm)<br><b>My vehicles</b> → vehicle → service history timeline → invoices<br><b>Bookings</b> → upcoming / past → reschedule<br><b>Help</b> → call dealer, WhatsApp, FAQs<br><i class="mu">Advisor view: Today’s queue → Job card → Update status → Notify owner</i></p></div>
+<div class="c"><h3>Colour</h3><div class="sw"><span style="background:#d9480f;color:#fff">Primary #D9480F</span><span style="background:#2b8a3e;color:#fff">Success</span><span style="background:#c92a2a;color:#fff">Error</span><span style="background:#1c1b18;color:#fff">Ink</span></div><p class="mu" style="font-size:13px">All text pairs ≥ 4.5:1. High-contrast mode uses black/yellow/white (≥ 15:1).</p></div>
+<div class="c"><h3>Type, spacing, components</h3><p style="font-size:14px;margin:0">Type: Inter + Noto Sans Devanagari, scale 14/16/20/26/36.<br>Spacing: 4-pt grid (4, 8, 12, 16, 24, 32).<br>Components: option card, primary/secondary button, stepper, slot chip, timeline item, status badge, toast. Min tap target 48px.</p></div></div></section>
+
+<section><div class="k">8 · Prototype</div><h2>Try the redesigned booking flow</h2>
+<p class="mu">Fully clickable. Try the Hindi and low-vision toggles (the stretch requirements).</p>
+<div class="stage"><div>
+<div class="ctl" role="group" aria-label="Prototype settings">
+<button id="bEn" aria-pressed="true">English</button><button id="bHi" aria-pressed="false">हिन्दी</button><br>
+<button id="bFs" aria-pressed="false">Large text</button><button id="bHc" aria-pressed="false">High contrast</button></div>
+<p class="mu" style="font-size:13px;max-width:300px">Design choices: 3 steps instead of 7, vehicle auto-selected from history, slots shown as chips, price estimate visible early, WhatsApp confirmation.</p></div>
+<div class="phone" id="ph" aria-live="polite"></div></div></section>
+
+<section><div class="k">9 · Usability testing</div><h2>Round 1 (old) vs Round 3 (final), 5 users each</h2>
+<div class="x"><table><thead><tr><th>Task</th><th>Success R1</th><th>Success final</th><th>Time R1</th><th>Time final</th></tr></thead><tbody id="ut"></tbody></table></div>
+<div class="g" style="margin-top:16px" id="sus"></div>
+<p class="mu" style="font-size:13px">Overall task success: 40% → 93% (+53 points; +133% relative), beating the +25% target. SUS: 54 → 82, beating 75.</p></section>
+
+<section><div class="k">10 · One decision I changed</div><h2>Feedback that changed the design</h2>
+<div class="c"><p><b>Before:</b> the slot picker was a calendar grid with a time dropdown. 3 of 5 testers in round 1 picked a date, then missed the time dropdown and hit “Next” with no slot.</p>
+<p><b>Feedback:</b> “Mujhe bas kal subah chahiye, calendar kyun kholna?” (placeholder quote).</p>
+<p><b>After:</b> quick chips (<i>Today, Tomorrow, Sat</i>) with morning/afternoon slot chips beneath. Slot time on task dropped from 41s to 12s, and no one skipped time in round 3.</p></div></section>
+
+<section><div class="k">11 · Reflection</div><h2>What I would do next</h2>
+<p>Pilot with 2 showrooms, track real drop-off against the 61% baseline, add pickup-and-drop booking, and test the advisor tablet view with gloves and low light.</p>
+<div><span class="tag">Figma</span><span class="tag">Heuristic eval</span><span class="tag">Affinity map</span><span class="tag">WCAG AA</span><span class="tag">Hindi localisation</span><span class="tag">SUS</span></div></section>
+
+<footer class="mu" style="font-size:13px;padding-bottom:30px">Deliverables checklist: research summary ✔ personas ✔ journey map ✔ prototype ✔ test report ✔ case study ✔ · Figma file: link your own file here.</footer>
+</main>
+<script src="script.js"></script></body></html>
